@@ -1,8 +1,40 @@
-# React + Vite
+# Sam's Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, high-performance portfolio website built with **React** and **Vite**.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Developer & Photographer Focus**: Sections tailored to showcase both tech expertise and visual storytelling.
+- **Premium Aesthetics**: Dark mode design with glassmorphism, linear gradients, and smooth scroll animations.
+- **Architecture Expertise**: Featured section for Computer/Mobile Architecture services.
+- **Fully Responsive**: Optimized for all devices (Mobile, Tablet, Desktop).
+- **Contact Form**: Functional user interface for inquiries.
+
+## 🚀 Tech Stack
+
+- **Core**: React 18
+- **Build Tool**: Vite
+- **Styling**: Vanilla CSS (Custom variable-based design system)
+- **Animations**: CSS Transitions & Intersection Observer
+
+## 🛠️ Getting Started
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/whitedevil133/Sam-personal-portfolio.git
+   ```
+2. **Install dependencies**:
+   ```bash
+   cd Sam-personal-portfolio
+   npm install
+   ```
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+## 📸 Portfolio Preview
+The site features a dynamic hero section, interactive skills grid, and a filterable-style project gallery.
+
+---
+Created with ❤️ by Sam
